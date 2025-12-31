@@ -233,3 +233,34 @@ margin-top: 80px;
   object-fit: cover;
   border-radius: 16px;
 }
+/* counter section */
+
+.stats {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #ffffff;
+}
+.stats h2 {
+  font-size: 30px;
+  margin-bottom: 40px;
+  font-weight: 800;
+}
+.stats-container {
+  display: flex;
+  justify-content: center;
+  
+  justify-content: space-around;
+  
+}
+.stat-box h3 {
+  font-size: 45px;
+  color: #000;
+  margin-bottom: 20px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.stat-box p {
+  color: #4CAF50;
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+}
