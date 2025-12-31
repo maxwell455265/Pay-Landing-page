@@ -175,3 +175,61 @@ margin-top: 80px;
     padding: 20px 245px;
 
 }
+
+/* the advert section to style */
+.advert{
+  display: flex;
+  gap: 24px;
+  padding:16px 80px;
+  
+}
+
+/* LEFT content  */
+.advert-left {
+    position: relative;
+  flex: 2;
+  background: #d9ffd9;
+  padding: 48px;
+  border-radius: 16px;
+  overflow: hidden;
+
+}
+.dashboard-wrap{
+    position: relative;
+    height: 150px;
+}
+.two{
+    background: rgb(241, 214, 162);
+}
+
+.advert-text h2 {
+  font-size: 36px;
+  margin: 12px 0;
+}
+
+.advert-text p {
+  max-width: 500px;
+  line-height: 1.6;
+}
+
+.dashboard-img {
+    position: absolute;
+    left: 50;
+    right: 50;
+    bottom: -10;
+  width:84%;
+  max-width: none;
+}
+
+
+/* RIGHT IMAGE  */
+.advert-right {
+  flex: 1;
+}
+
+.advert-right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+}
