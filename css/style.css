@@ -264,3 +264,48 @@ margin-top: 80px;
   font-size: 16px;
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.services {
+  height: 100vh;
+  background: linear-gradient(
+      rgba(0,0,0,0.5),
+      rgba(0,0,0,0.5)
+    ),
+    url("../IMAGE/loyalty-img2.png");
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+  padding: 0 60px;
+}
+
+.services-content {
+  color: #ffffff;
+  max-width: 500px;
+}
+.services-content .tag {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #ff9800;
+}
+.services-content h2 {
+  font-size: 45px;
+  margin: 15px 0;
+}
+.services-content p {
+  font-size: 16px;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background-color: #ff9800;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
