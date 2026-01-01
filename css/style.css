@@ -535,3 +535,66 @@ margin-top: 80px;
   width: 400px;
   height: 300px;
 }
+
+.newsletter {
+  background-color: black;
+  color: #fff; 
+  padding: 70px 20px;
+  text-align: justify;
+  margin-bottom: 1px solid gray;
+
+}
+.container-newsletter{
+  display: flex;
+  gap: 60px;
+  justify-content: space-between;
+  align-items: center;
+}
+.newsletter-text{
+  padding-left: 25px;
+}
+.newsletter h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+  font-weight: 900;
+}
+
+.newsletter p {
+  font-size: 15px;
+  margin-bottom: 25px;
+
+ 
+}
+
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-right: 30px;
+}
+
+.newsletter-form input {
+  padding: 12px 15px;
+  border: 1px solid orange;
+  border-radius: 8px;
+  width: 350px;
+  outline:none;
+  background-color: transparent;
+}
+.newsletter-form input:focus
+{
+  color: whitesmoke;
+}
+
+.newsletter-form button {
+  padding: 15px 27px;
+  background-color: #ff9800;
+  border: none;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size:16px ;
+  font-weight: 600;
+}
+
