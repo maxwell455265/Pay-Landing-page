@@ -537,11 +537,11 @@ margin-top: 80px;
 }
 
 .newsletter {
-  background-color: black;
+  background-color: #111;
   color: #fff; 
   padding: 70px 20px;
   text-align: justify;
-  margin-bottom: 1px solid gray;
+  border-bottom: 1px solid gray;
 
 }
 .container-newsletter{
@@ -559,7 +559,7 @@ margin-top: 80px;
   font-weight: 900;
 }
 
-.newsletter p {
+.newsletter p, .footer-bottom p {
   font-size: 15px;
   margin-bottom: 25px;
 
@@ -598,3 +598,69 @@ margin-top: 80px;
   font-weight: 600;
 }
 
+.footer {
+  background-color: #111;
+  color: #ddd;
+  padding: 60px 20px 20px;
+  
+}
+
+.footer-container {
+  
+  margin: auto;
+justify-content: space-between;
+  display: flex;
+ gap: 60px;
+  flex-wrap: wrap;
+}
+.footer-logo{
+  width: 100px;
+  margin-bottom: 20px;
+}
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  text-align: justify;
+  align-items: flex-start;
+  padding-left: 40px;
+
+}
+
+
+.footer-links h4 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+.footer-links{
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+
+}
+.footer-links a , .footer-icon a, .terms a{
+  color: #ccc;
+  font-size: 14px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-bottom: 8px;
+  line-height: 2em;
+}
+
+.footer-links a:hover,.footer-icon a:hover, .terms a:hover {
+  color: #ff9800;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #333;
+  margin-top: 30px;
+  padding-top: 20px;
+  font-size: 18px;
+  color: #aaa;
+  display: flex;
+  justify-content: space-between;
+
+}
+.terms a{
+  padding-right: 20px;
+}
